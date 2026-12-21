@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>泉州 · 厦门 跨年 4 日攻略｜2026.12.31 — 2027.01.03</title>
+<title>闽南耍一下｜泉州 · 厦门 4 日攻略（2026.12.31 — 2027.01.03）</title>
 <style>/* required styles */
 
 .leaflet-pane,
@@ -668,50 +668,55 @@ svg.leaflet-image-layer.leaflet-interactive path {
 </style>
 <style>
 :root{
-  --ink:#1f2a33; --muted:#5f6b76; --line:rgba(31,42,51,.09);
-  --paper:#f7f3ec; --card:#ffffff; --sand:#f2e8d5;
-  --coral:#e85d3f; --coral-soft:#fff1ec; --sea:#1b6ca8; --sea-soft:#eef6fc;
-  --purple:#7b4aa8; --purple-soft:#f5effa; --teal:#138a7a; --teal-soft:#eaf7f4;
-  --amber:#b36b00; --amber-soft:#fff7e6; --green:#2e7d4f; --green-soft:#edf7f0;
-  --shadow:0 10px 34px rgba(31,42,51,.08);
-  --radius:18px;
+  --ink:#2b2620; --muted:#7d7162; --line:rgba(70,50,30,.13);
+  --paper:#f6f1e7; --card:#fffdf7; --sand:#efe6d6;
+  --coral:#a9482f; --coral-soft:#f7e6df; --sea:#2f5a63; --sea-soft:#e6eff0;
+  --purple:#8a5a3c; --purple-soft:#f3eadf; --teal:#4e6b57; --teal-soft:#e9f0ea;
+  --amber:#9a6b3f; --amber-soft:#f6edd9; --green:#4e6b57; --green-soft:#e9f0ea;
+  --shadow:0 12px 34px rgba(80,55,30,.09);
+  --radius:16px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
 body{
-  margin:0;background:var(--paper);color:var(--ink);
+  margin:0;color:var(--ink);
+  background-color:var(--paper);
+  background-image:radial-gradient(rgba(120,90,60,.06) 1px,transparent 1px);
+  background-size:20px 20px;
   font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
-  line-height:1.65;-webkit-font-smoothing:antialiased;
+  line-height:1.7;-webkit-font-smoothing:antialiased;
 }
+h1,h2,h3,h4,.nav-brand,.serif{font-family:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",Georgia,serif}
 a{color:inherit}
 img{max-width:100%}
 .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
 .serif{font-family:"Songti SC","STSong","Noto Serif SC",Georgia,serif}
 
 /* ---------- Nav ---------- */
-.nav{position:sticky;top:0;z-index:1200;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1240px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:18px;overflow-x:auto;white-space:nowrap}
-.nav-brand{font-weight:800;letter-spacing:.02em;font-size:15px;margin-right:6px}
+.nav{position:sticky;top:0;z-index:1200;background:rgba(246,241,231,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1240px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px}
+.nav-brand{font-weight:800;letter-spacing:.08em;font-size:17px;margin-right:8px;color:var(--ink)}
 .nav-brand span{color:var(--coral)}
-.nav a{color:var(--muted);text-decoration:none;font-size:13.5px;padding:6px 2px;border-bottom:2px solid transparent}
+.nav a{color:var(--muted);text-decoration:none;font-size:13.5px;padding:5px 2px;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{color:var(--ink);border-bottom-color:var(--coral)}
 
 /* ---------- Hero ---------- */
-.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#0e2438 0%,#16405c 42%,#2a6a80 68%,#e26a4a 100%);padding:72px 0 86px}
-.hero::before{content:"";position:absolute;right:-120px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,128,.55),rgba(255,196,128,0) 68%)}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--paper);clip-path:ellipse(75% 100% at 50% 100%)}
+.hero{position:relative;overflow:hidden;color:#fffdf7;padding:66px 0 96px;
+  background:
+    radial-gradient(circle at 84% 16%,rgba(227,192,138,.42),rgba(227,192,138,0) 42%),
+    radial-gradient(circle at 8% 96%,rgba(169,72,47,.62),rgba(169,72,47,0) 52%),
+    linear-gradient(135deg,#1b3438 0%,#274b52 46%,#5c3b2d 78%,#8f3f2a 100%);}
+.hero::before{content:"";position:absolute;right:-140px;top:-180px;width:600px;height:600px;border-radius:50%;border:1px solid rgba(255,253,247,.14);box-shadow:0 0 0 44px rgba(255,253,247,.04),0 0 0 96px rgba(255,253,247,.03)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:64px;background:var(--paper);clip-path:ellipse(75% 100% at 50% 100%)}
 .hero .wrap{position:relative;z-index:2}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);padding:6px 12px;border-radius:999px;margin-bottom:18px}
-.hero h1{font-size:clamp(36px,5.4vw,62px);line-height:1.08;margin:0 0 16px;letter-spacing:.01em;font-weight:800}
-.hero h1 em{font-style:normal;color:#ffd9a8}
-.hero p.lead{font-size:clamp(15px,1.6vw,18px);max-width:780px;color:rgba(255,255,255,.9);margin:0 0 26px}
-.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
-.hero-chip{font-size:12.5px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:38px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid transparent;transition:transform .15s ease, box-shadow .15s ease}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;background:rgba(255,253,247,.1);border:1px solid rgba(255,253,247,.26);padding:6px 13px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(44px,7vw,84px);line-height:1.05;margin:0 0 30px;letter-spacing:.06em;font-weight:800}
+.hero h1 em{font-style:normal;color:#f0d7ae}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid transparent;transition:transform .15s ease, box-shadow .15s ease}
 .btn:hover{transform:translateY(-1px)}
-.btn-primary{background:#ffb37a;color:#2b1a0f;box-shadow:0 8px 24px rgba(255,179,122,.35)}
-.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-primary{background:#e3c08a;color:#2b2620;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,253,247,.08);color:#fffdf7;border-color:rgba(255,253,247,.34)}
 .hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:880px}
 .hero-stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 16px;backdrop-filter:blur(6px)}
 .hero-stat b{display:block;font-size:22px;line-height:1.2}
@@ -747,7 +752,7 @@ img{max-width:100%}
 .traffic-top h3{margin:4px 0 4px;font-size:18px;line-height:1.3}
 .traffic-top p{margin:0;font-size:12.5px;opacity:.9}
 .traffic-body{padding:16px 18px 18px;font-size:13.5px;display:flex;flex-direction:column;gap:12px;flex:1}
-.plan{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fcfaf6}
+.plan{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fbf8f1}
 .plan.recommend{border-color:rgba(232,93,63,.35);background:var(--coral-soft)}
 .plan .plan-t{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13px;margin-bottom:4px}
 .plan .plan-t .pill{font-size:10.5px;padding:2px 7px;border-radius:999px;background:var(--coral);color:#fff;letter-spacing:.03em}
@@ -755,37 +760,37 @@ img{max-width:100%}
 .plan .pick{display:inline-block;margin-top:5px;font-size:12px;font-weight:700;color:var(--ink);background:#fff;border:1px dashed rgba(31,42,51,.25);border-radius:8px;padding:4px 8px}
 .callout{border-radius:14px;padding:14px 16px;font-size:13.5px;line-height:1.7;margin:14px 0}
 .callout b{font-weight:800}
-.callout-amber{background:var(--amber-soft);border:1px solid rgba(179,107,0,.22);color:#5a3a00}
-.callout-red{background:#fff1ee;border:1px solid rgba(232,93,63,.25);color:#6b2616}
-.callout-green{background:var(--green-soft);border:1px solid rgba(46,125,79,.2);color:#1d4a31}
-.callout-blue{background:var(--sea-soft);border:1px solid rgba(27,108,168,.2);color:#123f62}
+.callout-amber{background:var(--amber-soft);border:1px solid rgba(179,107,0,.22);color:#5a4426}
+.callout-red{background:#f8e6df;border:1px solid rgba(232,93,63,.25);color:#5f2a1c}
+.callout-green{background:var(--green-soft);border:1px solid rgba(46,125,79,.2);color:#2f4a39}
+.callout-blue{background:var(--sea-soft);border:1px solid rgba(27,108,168,.2);color:#22444b}
 .mini-timeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0 4px}
-.mini-timeline .mt{background:#fcfaf6;border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+.mini-timeline .mt{background:#fbf8f1;border:1px solid var(--line);border-radius:10px;padding:9px 10px}
 .mini-timeline .mt b{display:block;font-size:12.5px;color:var(--coral)}
 .mini-timeline .mt span{font-size:11.5px;color:var(--muted);line-height:1.45;display:block}
 
 /* ---------- Map ---------- */
 .map-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.85fr);gap:16px;align-items:start}
 .map-card{overflow:hidden}
-.map-tabs{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);background:#fffdf9}
+.map-tabs{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);background:#fbf7ef}
 .map-tab{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 13px;font-size:12.8px;font-weight:700;cursor:pointer;transition:all .15s ease}
 .map-tab:hover{border-color:rgba(31,42,51,.3)}
 .map-tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
-#map{height:610px;width:100%;background:#e9eef0}
-.map-foot{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:10px 14px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);background:#fffdf9}
+#map{height:610px;width:100%;background:#e8e2d5}
+.map-foot{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:10px 14px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);background:#fbf7ef}
 .legend{display:flex;flex-wrap:wrap;gap:10px}
 .legend span{display:inline-flex;align-items:center;gap:5px}
 .legend i{width:9px;height:9px;border-radius:50%;display:inline-block}
 .map-side{overflow:hidden}
-.side-head{padding:14px 16px;border-bottom:1px solid var(--line);background:#fffdf9}
+.side-head{padding:14px 16px;border-bottom:1px solid var(--line);background:#fbf7ef}
 .side-head h3{margin:0 0 2px;font-size:16px}
 .side-head p{margin:0;color:var(--muted);font-size:12.5px}
 .side-list{max-height:548px;overflow:auto;padding:6px}
 .side-item{display:flex;gap:10px;padding:10px 10px;border-radius:11px;cursor:pointer;border:1px solid transparent;transition:background .12s ease}
-.side-item:hover{background:#faf6ef}
+.side-item:hover{background:#f6f0e4}
 .side-item.active{background:var(--coral-soft);border-color:rgba(232,93,63,.25)}
 .side-num{flex:0 0 24px;height:24px;border-radius:50%;color:#fff;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.side-num.food{background:#7a4b2a}
+.side-num.food{background:#8a5a3c}
 .side-main{min-width:0}
 .side-time{font-size:11.5px;color:var(--coral);font-weight:800;letter-spacing:.02em}
 .side-name{font-size:13.5px;font-weight:800;line-height:1.35;margin:1px 0 2px}
@@ -803,7 +808,7 @@ img{max-width:100%}
 .popup{width:272px;max-width:78vw}
 .popup .p-time{font-size:11.5px;font-weight:800;color:var(--coral);letter-spacing:.03em}
 .popup h4{margin:2px 0 6px;font-size:15px;line-height:1.35}
-.popup .p-desc{font-size:12.5px;color:#3c4852;margin:0 0 6px}
+.popup .p-desc{font-size:12.5px;color:#4a4036;margin:0 0 6px}
 .popup .p-tip{font-size:12px;color:#5a4a2f;background:var(--amber-soft);border-radius:8px;padding:7px 8px;margin:0 0 9px}
 .popup .p-links{display:flex;flex-wrap:wrap;gap:6px}
 .popup .p-links a{font-size:11.5px;font-weight:700;text-decoration:none;padding:5px 9px;border-radius:999px;background:var(--ink);color:#fff}
@@ -834,19 +839,19 @@ img{max-width:100%}
 .tl-dot{width:11px;height:11px;border-radius:50%;margin-top:6px;position:relative;z-index:1;box-shadow:0 0 0 3px #fff}
 .tl-body{padding-bottom:2px}
 .tl-title{font-size:15px;font-weight:800;line-height:1.4;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.tl-desc{font-size:13px;color:#3f4b55;margin-top:4px;line-height:1.65}
+.tl-desc{font-size:13px;color:#5f5a52;margin-top:4px;line-height:1.65}
 .tl-tip{font-size:12.5px;color:#5a4a2f;background:var(--amber-soft);border-radius:9px;padding:7px 9px;margin-top:7px;line-height:1.6}
 .tl-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .tl-links a{font-size:11.5px;font-weight:700;text-decoration:none;padding:4px 9px;border-radius:999px;border:1px solid rgba(31,42,51,.18);color:var(--ink);background:#fff}
 .tl-links a:hover{border-color:var(--ink)}
 .tag{display:inline-block;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;letter-spacing:.02em;white-space:nowrap}
-.tag-transit{background:var(--sea-soft);color:#145a8c}
-.tag-food{background:var(--coral-soft);color:#b23a22}
-.tag-spot{background:var(--green-soft);color:#236b43}
-.tag-hotel{background:var(--purple-soft);color:#5d3585}
-.tag-must{background:#fff1d6;color:#8a5200}
-.tag-michelin{background:#f3e8ff;color:#5b2a86}
-.tag-old{background:#eef1f4;color:#3f4b55}
+.tag-transit{background:var(--sea-soft);color:#2f5a63}
+.tag-food{background:var(--coral-soft);color:#a9482f}
+.tag-spot{background:var(--green-soft);color:#4e6b57}
+.tag-hotel{background:var(--purple-soft);color:#7a5a3c}
+.tag-must{background:#f6edd9;color:#8a6226}
+.tag-michelin{background:#efe6d8;color:#6b4f38}
+.tag-old{background:#ece8e1;color:#5f5a52}
 
 /* ---------- Food ---------- */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
@@ -859,13 +864,26 @@ img{max-width:100%}
 .food-card h4{margin:0;font-size:15.5px;line-height:1.35}
 .food-card .price{font-size:13px;font-weight:800;color:var(--coral);white-space:nowrap}
 .food-card .area{font-size:12px;color:var(--muted)}
-.food-card .dish{font-size:13px;font-weight:700;color:#2f3a43}
+.food-card .dish{font-size:13px;font-weight:700;color:#3a3229}
 .food-card .meal{font-size:12.5px;color:var(--sea);font-weight:700}
 .food-card .note{font-size:12.5px;color:var(--muted);line-height:1.6}
 .food-card .badges{display:flex;flex-wrap:wrap;gap:5px}
-.food-card .fc-links{margin-top:auto;padding-top:4px;display:flex;gap:8px}
+.food-card .fc-links{margin-top:auto;padding-top:4px;display:flex;flex-wrap:wrap;gap:6px 8px}
 .food-card .fc-links a{font-size:11.5px;font-weight:700;text-decoration:none;padding:5px 9px;border-radius:999px;border:1px solid rgba(31,42,51,.18);color:var(--ink)}
 .food-card .fc-links a:hover{border-color:var(--ink)}
+
+/* ---------- Zanhua ---------- */
+.zh-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:14px}
+.zh-card{padding:18px;display:flex;flex-direction:column;gap:8px}
+.zh-card .zh-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.zh-card h4{margin:0;font-size:16px;line-height:1.35}
+.zh-card .zh-price{font-size:13px;font-weight:800;color:var(--coral);white-space:nowrap}
+.zh-card .zh-addr{font-size:12px;color:var(--muted)}
+.zh-card .zh-badges{display:flex;flex-wrap:wrap;gap:5px}
+.zh-card .zh-note{font-size:12.8px;color:var(--muted);line-height:1.65}
+.zh-card .zh-links{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:8px}
+.zh-card .zh-links a{font-size:11.5px;font-weight:700;text-decoration:none;padding:5px 9px;border-radius:999px;border:1px solid rgba(70,50,30,.18);color:var(--ink);background:#fff}
+.zh-card .zh-links a:hover{border-color:var(--ink)}
 
 /* ---------- Shopping ---------- */
 .shop-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -882,15 +900,15 @@ img{max-width:100%}
 .check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .check-card{padding:18px}
 .check-card h3{margin:0 0 10px;font-size:16px}
-.check-item{display:flex;gap:9px;align-items:flex-start;padding:6px 0;font-size:13.2px;line-height:1.55;color:#33404a}
+.check-item{display:flex;gap:9px;align-items:flex-start;padding:6px 0;font-size:13.2px;line-height:1.55;color:#3f362c}
 .check-item input{margin-top:3px;width:16px;height:16px;accent-color:var(--coral);flex:0 0 auto}
 .check-item b{font-weight:800}
 .check-progress{font-size:12px;color:var(--muted);margin-left:auto}
 
 /* ---------- Footer ---------- */
-.footer{margin-top:58px;background:#14212c;color:rgba(255,255,255,.78);padding:34px 0 42px;font-size:12.5px;line-height:1.75}
+.footer{margin-top:58px;background:#1c2b2e;color:rgba(255,255,255,.78);padding:34px 0 42px;font-size:12.5px;line-height:1.75}
 .footer h4{color:#fff;font-size:14px;margin:0 0 10px}
-.footer a{color:#ffc79f;text-decoration:none;border-bottom:1px solid rgba(255,199,159,.35)}
+.footer a{color:#e3c08a;text-decoration:none;border-bottom:1px solid rgba(255,199,159,.35)}
 .footer .src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px}
 .footer .note{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.55)}
 
@@ -900,14 +918,18 @@ img{max-width:100%}
   .map-layout{grid-template-columns:1fr}
   #map{height:500px}
   .side-list{max-height:360px}
-  .food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .food-grid,.zh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:700px){
+  html{scroll-padding-top:104px}
   .wrap{padding:0 16px}
-  .nav-inner{padding:9px 16px}
-  .hero{padding:48px 0 70px}
+  .nav-inner{padding:8px 16px;gap:2px 12px}
+  .nav-brand{font-size:16px;margin-right:2px}
+  .nav a{font-size:12.5px;padding:4px 2px}
+  .hero{padding:44px 0 74px}
+  .hero h1{letter-spacing:.04em}
   .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .overview-grid,.food-grid,.shop-grid,.check-grid,.footer .src{grid-template-columns:1fr}
+  .overview-grid,.food-grid,.zh-grid,.shop-grid,.check-grid,.footer .src{grid-template-columns:1fr}
   .mini-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
   #map{height:420px}
   .timeline{padding:16px 14px 6px}
@@ -921,12 +943,13 @@ img{max-width:100%}
 
 <nav class="nav">
   <div class="nav-inner">
-    <div class="nav-brand">泉州·厦门 <span>跨年 4 日</span></div>
+    <div class="nav-brand">闽南<span>耍一下</span></div>
     <a href="#overview">总览</a>
     <a href="#traffic">跨年交通</a>
     <a href="#map">路线地图</a>
     <a href="#days">每日行程</a>
-    <a href="#food">美食清单</a>
+    <a href="#food">美食</a>
+    <a href="#zanhua">簪花店</a>
     <a href="#shopping">伴手礼</a>
     <a href="#checklist">行前清单</a>
   </div>
@@ -934,25 +957,11 @@ img{max-width:100%}
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">2026.12.31 — 2027.01.03 · 4 天 3 晚 · 2 人</div>
-    <h1>泉州 · 厦门<br><em>跨年漫游</em></h1>
-    <p class="lead">深圳北出发，住集美学村不换酒店；跨年夜去同安彩虹沙滩看烟花，1 月 1 日厦门岛一日，1 月 2 日泉州簪花 + 古城 citywalk，1 月 3 日集美学村慢慢逛，晚上 19:30 回深圳北。</p>
-    <div class="hero-chips">
-      <span class="hero-chip">高铁往返</span>
-      <span class="hero-chip">3 晚同一家汉庭</span>
-      <span class="hero-chip">高德底图 · 可交互路线</span>
-      <span class="hero-chip">2026 大众点评必吃榜</span>
-      <span class="hero-chip">2027 福建米其林</span>
-    </div>
+    <div class="eyebrow">2026.12.31 — 2027.01.03 · 泉州 / 厦门</div>
+    <h1>闽南耍一下</h1>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#map">打开路线地图 →</a>
       <a class="btn btn-ghost" href="#traffic">先看跨年交通方案</a>
-    </div>
-    <div class="hero-stats">
-      <div class="hero-stat"><b>4 天</b><span>12/31 — 1/3</span></div>
-      <div class="hero-stat"><b>2 城</b><span>厦门 · 泉州</span></div>
-      <div class="hero-stat"><b>1 家酒店</b><span>汉庭集美学村店 · 3 晚</span></div>
-      <div class="hero-stat"><b>0 回头路</b><span>每天一条顺向动线</span></div>
     </div>
   </div>
 </header>
@@ -964,37 +973,37 @@ img{max-width:100%}
     <div class="section-head">
       <div class="kicker">At a glance</div>
       <h2>四天怎么走：一张总览先看懂</h2>
-      <p>核心思路：<b>以集美学村为圆心</b>，12/31 晚上去同安彩虹沙滩跨年，1/1 坐地铁 1 号线进岛玩一天，1/2 高铁去泉州簪花逛古城，1/3 留给集美学村。全程不换酒店，行李只在 1/3 早上寄存一次。</p>
+      <p>核心思路：<b>以集美学村为圆心</b>，12/31 晚上去同安彩虹沙滩跨年，1/1 睡到自然醒再进岛（老城咖啡街 + 沙坡尾 + 南普陀 + 环岛路 + 鼓浪屿），1/2 高铁去泉州簪花逛古城，1/3 留给集美学村。全程不换酒店，行李只在 1/3 上午寄存一次。</p>
     </div>
     <div class="overview-grid">
-      <a class="day-teaser card" style="--c:#e85d3f" href="#day-d0">
+      <a class="day-teaser card" style="--c:#a9482f" href="#day-d0">
         <span class="bar"></span>
         <div class="d">12/31 周四 · 跨年</div>
         <h3>抵达 + 彩虹沙滩跨年</h3>
         <p>19:30 厦门北 → 地铁到酒店 → 21:00 出发去同安彩虹沙滩 → 00:00 烟花 → 01:15 回酒店。</p>
       </a>
-      <a class="day-teaser card" style="--c:#1b6ca8" href="#day-d1">
+      <a class="day-teaser card" style="--c:#2f5a63" href="#day-d1">
         <span class="bar"></span>
-        <div class="d">1/1 周五 · 厦门岛</div>
-        <h3>八市 → 沙坡尾 → 曾厝垵</h3>
-        <p>地铁 1 号线直达镇海路；老城早餐、海边的厦大/白城、环岛路日落、中山路晚餐，顺时针不走回头路。</p>
+        <div class="d">1/1 周五 · 厦门岛 + 鼓浪屿</div>
+        <h3>幸福路 → 斗西路 → 沙坡尾 → 鼓浪屿</h3>
+        <p>10:30 出门；老城咖啡街 → 乌糖午餐 → 沙坡尾 → 南普陀 → 环岛路 → 16:50 鼓浪屿日落 → 中山路晚餐 → 地铁回。</p>
       </a>
-      <a class="day-teaser card" style="--c:#7b4aa8" href="#day-d2">
+      <a class="day-teaser card" style="--c:#8a5a3c" href="#day-d2">
         <span class="bar"></span>
         <div class="d">1/2 周六 · 泉州</div>
         <h3>蟳埔簪花 + 古城 citywalk</h3>
-        <p>09:30 高铁 → 10:35 蟳埔村簪真花 → 开元寺/西街 → 钟楼 → 中山路 → 关岳庙 → 天后宫 → 21:00 回厦门北。</p>
+        <p>09:30 高铁 → 10:40 蟳埔村簪真花 → 开元寺/西街 → 钟楼 → 中山路 → 关岳庙 → 天后宫 → 21:00 回厦门北。</p>
       </a>
-      <a class="day-teaser card" style="--c:#138a7a" href="#day-d3">
+      <a class="day-teaser card" style="--c:#4e6b57" href="#day-d3">
         <span class="bar"></span>
         <div class="d">1/3 周日 · 集美</div>
         <h3>集美学村慢逛 + 返程</h3>
-        <p>石鼓路早餐 → 大社 → 龙舟池 → 鳌园/纪念馆 → 好口味煎蟹 → 十里长堤日落 → 19:30 回深圳北。</p>
+        <p>10:30 退房寄存 → 石鼓路早午餐 → 大社 → 好口味煎蟹 → 龙舟池 → 鳌园/纪念馆 → 十里长堤日落 → 19:30 回深圳北。</p>
       </a>
     </div>
     <div class="key-grid">
       <div class="key-card card">
-        <span class="k" style="--coral:#e85d3f">先纠正一个位置</span>
+        <span class="k" style="--coral:#a9482f">先纠正一个位置</span>
         <h4>彩虹沙滩不在集美学村旁边</h4>
         <p>彩虹沙滩在同安区环东浪漫线（美林街道金海社区），离汉庭约 6.5 km，正常打车 20 分钟，跨年夜请按 40—60 分钟预留。集美学村/龙舟池/十里长堤属于集美街道、侨英街道，<b>全年禁放烟花</b>，不要在酒店附近放。</p>
       </div>
@@ -1005,8 +1014,8 @@ img{max-width:100%}
       </div>
       <div class="key-card card">
         <span class="k">最需要提前办的三件事</span>
-        <h4>簪花预约、餐厅订位、厦大摇号</h4>
-        <p>蟳埔簪花 12/31 前约好并确认“真花”；堂宴（1/1 晚）、好口味（1/3 午）提前订位；厦大 1/1 入校需 12/29 0:00 登记摇号，不中签就直接跳过，不影响主线。</p>
+        <h4>簪花预约、鼓浪屿船票、餐厅订位</h4>
+        <p>蟳埔簪花 12/31 前约好并确认“真花”；鼓浪屿 1/1 下午的船票提前在「屿见厦门」小程序买（节假日票紧，实名制）；堂宴（1/1 20:00）、好口味（1/3 12:10）提前订位。</p>
       </div>
     </div>
   </div>
@@ -1022,7 +1031,7 @@ img{max-width:100%}
     </div>
 
     <div class="traffic-grid">
-      <div class="traffic-card card" style="--c1:#1b4b6b;--c2:#2f7fa3">
+      <div class="traffic-card card" style="--c1:#22454c;--c2:#3a6b73">
         <div class="traffic-top">
           <div class="seg">Segment 1 · 19:30</div>
           <h3>厦门北站 → 汉庭酒店</h3>
@@ -1045,7 +1054,7 @@ img{max-width:100%}
         </div>
       </div>
 
-      <div class="traffic-card card" style="--c1:#b6452b;--c2:#e85d3f">
+      <div class="traffic-card card" style="--c1:#8f3f2a;--c2:#a9482f">
         <div class="traffic-top">
           <div class="seg">Segment 2 · 21:00</div>
           <h3>酒店 → 彩虹沙滩</h3>
@@ -1072,7 +1081,7 @@ img{max-width:100%}
         </div>
       </div>
 
-      <div class="traffic-card card" style="--c1:#5b2a86;--c2:#7b4aa8">
+      <div class="traffic-card card" style="--c1:#6b4f38;--c2:#8a5a3c">
         <div class="traffic-top">
           <div class="seg">Segment 3 · 00:30—01:00</div>
           <h3>彩虹沙滩 → 汉庭酒店</h3>
@@ -1147,11 +1156,11 @@ img{max-width:100%}
         <div id="map"></div>
         <div class="map-foot">
           <div class="legend">
-            <span><i style="background:#e85d3f"></i>12/31 跨年</span>
-            <span><i style="background:#1b6ca8"></i>1/1 厦门岛</span>
-            <span><i style="background:#7b4aa8"></i>1/2 泉州</span>
-            <span><i style="background:#138a7a"></i>1/3 集美</span>
-            <span><i style="background:#7a4b2a"></i>美食</span>
+            <span><i style="background:#a9482f"></i>12/31 跨年</span>
+            <span><i style="background:#2f5a63"></i>1/1 厦门岛·鼓浪屿</span>
+            <span><i style="background:#8a5a3c"></i>1/2 泉州</span>
+            <span><i style="background:#4e6b57"></i>1/3 集美</span>
+            <span><i style="background:#8a5a3c"></i>美食</span>
           </div>
           <div>底图 © 高德地图 · 坐标已转 GCJ-02 · 信息截至 2026-12-21</div>
         </div>
@@ -1179,13 +1188,83 @@ img{max-width:100%}
   </div>
 </section>
 
+<!-- ================= ZANHUA ================= -->
+<section class="section" id="zanhua">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Zanhua · Xunpu</div>
+      <h2>泉州簪花：真花簪花围 + 5 家口碑店</h2>
+      <p>1/2 上午 10:30 到蟳埔村，12:50 离开。簪花围是国家级非遗，村里统一定价约 <b>40 元/人起</b>（含盘发 + 鲜花 + 1—2 套服装），化妆/摄影另计。想簪真花，预约时一定明确说“<b>要真花 / 鲜花簪花围</b>”。</p>
+    </div>
+    <div class="zh-grid">
+      <div class="card zh-card">
+        <div class="zh-top"><h4>蟳埔女写生基地</h4><div class="zh-price">¥40 起/人</div></div>
+        <div class="zh-addr">海华路 803 号</div>
+        <div class="zh-badges"><span class="tag tag-must">真花</span><span class="tag tag-old">蚵壳厝取景</span></div>
+        <div class="zh-note">写实风、盘发细致，离蚵壳厝和顺济宫都近；适合想认真拍一组“蟳埔女”的人。提前 1—2 天在美团/大众点评/小红书搜店名约 10:30 档。</div>
+        <div class="zh-links">
+          <a href="https://uri.amap.com/search?keyword=%E8%9F%B3%E5%9F%94%E5%A5%B3%E5%86%99%E7%94%9F%E5%9F%BA%E5%9C%B0&city=%E6%B3%89%E5%B7%9E&src=xmqz-guide&coordinate=gaode&callnative=1" target="_blank" rel="noopener">高德搜索</a>
+          <a href="https://www.meituan.com/s/%E8%9F%B3%E5%9F%94%E5%A5%B3%E5%86%99%E7%94%9F%E5%9F%BA%E5%9C%B0/" target="_blank" rel="noopener">美团搜店</a>
+        </div>
+      </div>
+      <div class="card zh-card">
+        <div class="zh-top"><h4>蟳埔文创摄影基地</h4><div class="zh-price">¥40 起/人</div></div>
+        <div class="zh-addr">海华路 763 号</div>
+        <div class="zh-badges"><span class="tag tag-must">真花</span><span class="tag tag-old">妆造+摄影</span></div>
+        <div class="zh-note">盘发、服装、摄影师一条龙，适合想省心出片的人；预约时问清精修张数、底片是否全送、化妆是否加价，摄影套餐另计。</div>
+        <div class="zh-links">
+          <a href="https://uri.amap.com/search?keyword=%E8%9F%B3%E5%9F%94%E6%96%87%E5%88%9B%E6%91%84%E5%BD%B1%E5%9F%BA%E5%9C%B0&city=%E6%B3%89%E5%B7%9E&src=xmqz-guide&coordinate=gaode&callnative=1" target="_blank" rel="noopener">高德搜索</a>
+          <a href="https://www.meituan.com/s/%E8%9F%B3%E5%9F%94%E6%96%87%E5%88%9B%E6%91%84%E5%BD%B1%E5%9F%BA%E5%9C%B0/" target="_blank" rel="noopener">美团搜店</a>
+        </div>
+      </div>
+      <div class="card zh-card">
+        <div class="zh-top"><h4>渔家老院子</h4><div class="zh-price">¥40 起/人</div></div>
+        <div class="zh-addr">海华路 799 号</div>
+        <div class="zh-badges"><span class="tag tag-must">真花</span><span class="tag tag-old">老院子场景</span></div>
+        <div class="zh-note">闽南老院子场景，适合两个人互拍；院子光线好，10:30—11:30 最柔和。提前 1—2 天约，确认是否含服装和盘发。</div>
+        <div class="zh-links">
+          <a href="https://uri.amap.com/search?keyword=%E6%B8%94%E5%AE%B6%E8%80%81%E9%99%A2%E5%AD%90%20%E8%9F%B3%E5%9F%94&city=%E6%B3%89%E5%B7%9E&src=xmqz-guide&coordinate=gaode&callnative=1" target="_blank" rel="noopener">高德搜索</a>
+          <a href="https://www.meituan.com/s/%E6%B8%94%E5%AE%B6%E8%80%81%E9%99%A2%E5%AD%90%20%E8%9F%B3%E5%9F%94/" target="_blank" rel="noopener">美团搜店</a>
+        </div>
+      </div>
+      <div class="card zh-card">
+        <div class="zh-top"><h4>阿玲簪花店</h4><div class="zh-price">¥40 起/人</div></div>
+        <div class="zh-addr">蟳埔村 372 号</div>
+        <div class="zh-badges"><span class="tag tag-must">真花</span><span class="tag tag-old">本地阿嬷手盘</span></div>
+        <div class="zh-note">村里老店，阿嬷手法快；早上去鲜花最新鲜，适合先簪花再逛蚵壳厝。想拍久一点就早点到店，别卡 10:30 整点。</div>
+        <div class="zh-links">
+          <a href="https://uri.amap.com/search?keyword=%E9%98%BF%E7%8E%B2%E7%B0%AA%E8%8A%B1%E5%BA%97%20%E8%9F%B3%E5%9F%94&city=%E6%B3%89%E5%B7%9E&src=xmqz-guide&coordinate=gaode&callnative=1" target="_blank" rel="noopener">高德搜索</a>
+          <a href="https://www.meituan.com/s/%E9%98%BF%E7%8E%B2%E7%B0%AA%E8%8A%B1%E5%BA%97%20%E8%9F%B3%E5%9F%94/" target="_blank" rel="noopener">美团搜店</a>
+        </div>
+      </div>
+      <div class="card zh-card">
+        <div class="zh-top"><h4>红浔哥簪花馆</h4><div class="zh-price">¥40 起/人</div></div>
+        <div class="zh-addr">海宁路 297 号</div>
+        <div class="zh-badges"><span class="tag tag-must">真花</span><span class="tag tag-old">离顺济宫近</span></div>
+        <div class="zh-note">海宁路沿线，离顺济宫和蚵壳厝近；拍完顺路逛村，12:50 打车去开元寺方便。以当季平台评价为准，去前先看实拍。</div>
+        <div class="zh-links">
+          <a href="https://uri.amap.com/search?keyword=%E7%BA%A2%E6%B5%94%E5%93%A5%E7%B0%AA%E8%8A%B1%E9%A6%86&city=%E6%B3%89%E5%B7%9E&src=xmqz-guide&coordinate=gaode&callnative=1" target="_blank" rel="noopener">高德搜索</a>
+          <a href="https://www.meituan.com/s/%E7%BA%A2%E6%B5%94%E5%93%A5%E7%B0%AA%E8%8A%B1%E9%A6%86/" target="_blank" rel="noopener">美团搜店</a>
+        </div>
+      </div>
+    </div>
+    <div class="callout callout-red"><b>怎么约、怎么分辨真花</b><br>
+      1）提前 1—2 天预约：元旦假期 10:30 档最紧，约 2 人，先问清“是否真花、是否含盘发/服装/化妆/摄影、押金多少”。<br>
+      2）真花 vs 假花：真花有花苞、有香味、花瓣薄，戴一下午会略蔫；假花是塑料/绢花，硬挺但拍照假。到店先看当天花，不满意就换店。<br>
+      3）价格：村里统一定价约 40 元/人起（盘发 + 鲜花 + 1—2 套服装）；化妆、摄影、精修另计，常见 50—200 元不等，以门店为准。<br>
+      4）穿着：簪花围本身很艳，穿素色/浅色上衣更出片；带件外套，海边风大。
+    </div>
+    <div class="callout callout-amber"><b>1/2 时间卡点</b>：10:40—12:50 一共 2 小时 10 分（簪花约 45 分钟 + 拍照 60 分钟 + 换衣/逛村 25 分钟）。12:50 准时打车去开元寺（约 25 分钟），13:15 到；别在村里磨太久，下午古城的时间账刚好卡住。</div>
+  </div>
+</section>
+
 <!-- ================= FOOD ================= -->
 <section class="section" id="food">
   <div class="wrap">
     <div class="section-head">
       <div class="kicker">Eat like a local</div>
       <h2>一日两餐 + 小吃：必吃榜与老字号清单</h2>
-      <p>以 <b>2026 大众点评必吃榜</b>（2026 年 6 月发布）、<b>2027 福建米其林指南</b>（2026 年 12 月 7 日发布）和泉州本地老字号为主，按行程顺路安排，不专程绕路。人均为参考价，节假日以门店为准；高德扫街榜可在出发前用高德地图实时复核。</p>
+      <p>以 <b>2026 大众点评必吃榜</b>（2026 年 6 月发布）、<b>2027 福建米其林指南</b>（2026 年 12 月 7 日发布）和泉州本地老字号为主，按行程顺路安排，不专程绕路。人均为参考价，节假日以门店为准；每张卡片都带<b>大众点评 / 美团</b>搜索链接，出发前可再核对营业时间与排队情况，高德扫街榜也可用高德地图实时复核。</p>
     </div>
     <div class="chips" id="food-chips">
       <button class="chip active" data-filter="all">全部</button>
@@ -1209,11 +1288,11 @@ img{max-width:100%}
     </div>
     <div class="shop-grid">
       <div class="shop-col card">
-        <h3><span style="width:8px;height:8px;border-radius:50%;background:#1b6ca8;display:inline-block"></span>厦门：中山路 / 八市顺路买</h3>
-        <p class="sub">1/1 晚上中山路晚餐后，或 1/3 上午石鼓路补货</p>
+        <h3><span style="width:8px;height:8px;border-radius:50%;background:#2f5a63;display:inline-block"></span>厦门：中山路 / 鼓浪屿顺路买</h3>
+        <p class="sub">1/1 晚上中山路晚餐后 / 鼓浪屿龙头路，或 1/3 上午石鼓路补货</p>
         <div class="shop-item">
           <div><b>阿吉仔馅饼</b><div class="where">大元路 37 号（八市旁）</div></div>
-          <div><p>本地人排队的老饼铺，马蹄酥、绿豆馅饼、椰子饼都稳；比景区店便宜。</p><div class="tagline">小红书热词：本地人排队 / 马蹄酥</div></div>
+          <div><p>本地人排队的老饼铺，马蹄酥、绿豆馅饼、椰子饼都稳；比景区店便宜。不在 1/1 主线上，想买可在中山路用黄则和/苏小糖替代。</p><div class="tagline">小红书热词：本地人排队 / 马蹄酥</div></div>
         </div>
         <div class="shop-item">
           <div><b>黄则和</b><div class="where">中山路门店</div></div>
@@ -1238,7 +1317,7 @@ img{max-width:100%}
       </div>
 
       <div class="shop-col card">
-        <h3><span style="width:8px;height:8px;border-radius:50%;background:#7b4aa8;display:inline-block"></span>泉州：西街 / 中山路 / 蟳埔顺路买</h3>
+        <h3><span style="width:8px;height:8px;border-radius:50%;background:#8a5a3c;display:inline-block"></span>泉州：西街 / 中山路 / 蟳埔顺路买</h3>
         <p class="sub">1/2 下午逛古城时买，晚上直接拎回厦门</p>
         <div class="shop-item">
           <div><b>源和堂蜜饯</b><div class="where">西街 / 中山路老字号</div></div>
@@ -1278,18 +1357,18 @@ img{max-width:100%}
     <div class="section-head">
       <div class="kicker">Before you go</div>
       <h2>行前清单：出发前把这 14 件事打勾</h2>
-      <p>勾选状态会保存在当前浏览器；最重要的三项是：簪花预约、跨年夜返程车、12/29 的厦大摇号登记。</p>
+      <p>勾选状态会保存在当前浏览器；最重要的三项是：簪花预约、跨年夜返程车、鼓浪屿船票。</p>
     </div>
     <div class="check-grid">
       <div class="check-card card">
         <h3>预约与订位 <span class="check-progress" id="prog-1"></span></h3>
-        <label class="check-item"><input type="checkbox" data-group="1"><span><b>蟳埔簪花预约</b>：12/31 前在小红书/美团/大众点评约 1/2 上午 10:30 档，2 人；明确“要真花/鲜花簪花围”，确认是否含服装、化妆、摄影。</span></label>
-        <label class="check-item"><input type="checkbox" data-group="1"><span><b>好口味煎蟹馆（集源店）</b>：确认 12/31 晚上营业到几点（20:25 到店是否来得及），或改订 1/3 中午 13:00。</span></label>
-        <label class="check-item"><input type="checkbox" data-group="1"><span><b>堂宴·老厦门私房菜（中山路店）</b>：订 1/1 18:00 两位；备选临家闽南菜（环岛路店）也订一个可取消的位。</span></label>
-        <label class="check-item"><input type="checkbox" data-group="1"><span><b>厦门大学摇号</b>：1/1 入校 → 12/29 0:00 在「厦门大学访客预约系统」公众号登记，16:00 摇号、20:00 出结果；不中签就跳过。</span></label>
+        <label class="check-item"><input type="checkbox" data-group="1"><span><b>蟳埔簪花预约</b>：12/31 前在美团/大众点评/小红书约 1/2 上午 10:30 档，2 人；明确“要真花/鲜花簪花围”，确认是否含服装、化妆、摄影。</span></label>
+        <label class="check-item"><input type="checkbox" data-group="1"><span><b>鼓浪屿船票</b>：1/1 下午 16:30 从东渡客运码头（厦鼓码头）→ 三丘田；提前在「屿见厦门」小程序买票（实名制，节假日票紧），船票含一次返程、返程航班不限、20 天内有效。</span></label>
+        <label class="check-item"><input type="checkbox" data-group="1"><span><b>堂宴·老厦门私房菜（中山路店）</b>：订 1/1 20:00 两位；备选临家闽南菜（环岛路店）也订一个可取消的位。</span></label>
         <label class="check-item"><input type="checkbox" data-group="1"><span><b>南普陀寺</b>：免费，节假日建议在公众号提前预约 1/1 下午时段。</span></label>
-        <label class="check-item"><input type="checkbox" data-group="1"><span><b>斯丹姜母鸭（涂门街总店）</b>：1/2 17:15 到店，饭点排队；可提前电话问能否留位。</span></label>
-        <label class="check-item"><input type="checkbox" data-group="1"><span><b>汉庭酒店</b>：确认 3 晚同一订单；1/3 早上退房后能否寄存行李到 17:30。</span></label>
+        <label class="check-item"><input type="checkbox" data-group="1"><span><b>好口味煎蟹馆（集源店）</b>：确认 12/31 晚上营业到几点（20:25 到店是否来得及），并订 1/3 12:10 两位。</span></label>
+        <label class="check-item"><input type="checkbox" data-group="1"><span><b>斯丹姜母鸭（涂门街总店）</b>：1/2 17:20 到店，饭点排队；可提前电话问能否留位。</span></label>
+        <label class="check-item"><input type="checkbox" data-group="1"><span><b>汉庭酒店</b>：确认 3 晚同一订单；1/3 10:30 退房后能否寄存行李到 17:30。</span></label>
       </div>
       <div class="check-card card">
         <h3>跨年与交通 <span class="check-progress" id="prog-2"></span></h3>
@@ -1314,16 +1393,19 @@ img{max-width:100%}
       <div>· 厦门本地宝：<a href="http://xm.bendibao.com/jieri/20251231/94824.shtm" target="_blank" rel="noopener">同安环东浪漫线（美林段）跨年活动/烟花规范/交通管制</a>（去年同期安排）</div>
       <div>· 厦门本地宝：<a href="https://m.xm.bendibao.com/jieri/94813.shtm" target="_blank" rel="noopener">跨年厦门地铁/BRT 延时公告</a>（去年同期，今年以官方为准）</div>
       <div>· 厦门本地宝：<a href="https://xm.bendibao.com/traffic/2026918/97384.shtm" target="_blank" rel="noopener">厦门地铁 1 号线首末班车时间表</a> / <a href="https://m.xm.bendibao.com/traffic/97386.shtm" target="_blank" rel="noopener">4 号线首末班车时间表</a></div>
-      <div>· 厦门本地宝：<a href="https://m.xm.bendibao.com/xiuxian/96005.shtm" target="_blank" rel="noopener">2026 厦门大学参观预约攻略（预约 + 摇号）</a></div>
+      <div>· 厦门轮渡：<a href="https://m.xmferry.com/wx/hb/yk/31734.htm" target="_blank" rel="noopener">厦门轮渡码头往返鼓浪屿三丘田码头（夜航时刻/票价）</a></div>
+      <div>· 厦门本地宝：<a href="https://m.xm.bendibao.com/tour/97696.shtm" target="_blank" rel="noopener">2026 去鼓浪屿怎么买船票（乘船指南 + 官方购票入口）</a></div>
+      <div>· 厦门文旅：<a href="http://m.toutiao.com/group/7323546676923908617/" target="_blank" rel="noopener">来厦门这条 500 米老街，真的会幸福（幸福路）</a></div>
       <div>· 厦门本地宝：<a href="https://xm.bendibao.com/xiuxian/20251230/94810.shtm" target="_blank" rel="noopener">厦门同安有证烟花零售店名单</a> / <a href="https://xm.bendibao.com/jieri/20251230/94811.shtm" target="_blank" rel="noopener">同安限放区域</a></div>
       <div>· 泉州本地宝：<a href="https://m.qz.bendibao.com/tour/32479.shtm" target="_blank" rel="noopener">泉州蟳埔村簪花攻略</a> / <a href="https://m.qz.bendibao.com/tour/35753.shtm" target="_blank" rel="noopener">簪花价格与交通</a></div>
       <div>· 泉州市政府：<a href="https://www.quanzhou.gov.cn/lyb/lyxw/202604/t20260428_3287052.htm" target="_blank" rel="noopener">“五一”泉州“食”在可以 10 条美食线路</a></div>
       <div>· 泉州网：<a href="https://www.qzwb.com/gb/content/2026-12/11/content_9266528.htm" target="_blank" rel="noopener">2027 福建省米其林指南发布（泉州 24 家上榜）</a></div>
-      <div>· 大众点评：<a href="https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=15&amp;ranktype=3" target="_blank" rel="noopener">2026 必吃榜（厦门）</a></div>
+      <div>· 大众点评：<a href="https://plat.dianping.com/app/femember-musteat-web/musteat-rank?cityid=15&amp;ranktype=3" target="_blank" rel="noopener">2026 必吃榜（厦门）</a> / <a href="https://www.dianping.com/quanzhou/ch10" target="_blank" rel="noopener">泉州美食频道</a></div>
+      <div>· 美团：<a href="https://www.meituan.com/" target="_blank" rel="noopener">美团美食 / 团购（搜店名）</a></div>
       <div>· 厦门文旅：<a href="http://m.toutiao.com/group/7683495524926554658/" target="_blank" rel="noopener">集美学村 72 小时深度体验（石鼓路小吃等）</a></div>
       <div>· 鲤城区政府：<a href="https://qzlc.gov.cn/zjlc/lcfq/you/202303/t20230323_2861132.htm" target="_blank" rel="noopener">古城祈福游（开元寺/府文庙/清净寺/天后宫开放时间）</a></div>
     </div>
-    <div class="note">信息截至 2026-12-21。跨年夜交通管制、地铁/BRT 延时、烟花限放时段与指定区域通常在 12 月底由“厦门公安 / 厦门地铁 / 同安发布”等发布，出发前 1—2 天请再核对官方最新公告。地图标记坐标为示意（已由 WGS-84 转 GCJ-02），门店导航请以高德地图搜索结果为准。</div>
+    <div class="note">信息截至 2026-12-21。跨年夜交通管制、地铁/BRT 延时、烟花限放时段与指定区域通常在 12 月底由“厦门公安 / 厦门地铁 / 同安发布”等发布，出发前 1—2 天请再核对官方最新公告。鼓浪屿船票班次/票价以「屿见厦门」小程序当日为准；1/1 建议提前 3—5 天买 16:30 左右厦鼓码头→三丘田的票。地图标记坐标为示意（已由 WGS-84 转 GCJ-02），门店导航请以高德地图搜索结果为准。</div>
   </div>
 </footer>
 
@@ -1339,32 +1421,32 @@ img{max-width:100%}
    ============================================================ */
 const DAY_META = {
   d0: {
-    label: '12/31 跨年', short: '12/31', color: '#e85d3f', c2: '#ff9a6b',
+    label: '12/31 跨年', short: '12/31', color: '#a9482f', c2: '#c97455',
     title: '深圳北 → 厦门北 → 集美学村 → 彩虹沙滩跨年',
     summary: '19:30 到厦门北，地铁 1 号线进集美学村；20:10 办入住；20:25 快速晚餐；21:05 出发去同安彩虹沙滩；00:00 跨年烟花；00:45 预约车回酒店（约 01:15 到）。',
     route: ['xm-north','hanting','haokouwei','dongting','rainbow','meifeng','hanting'],
     back: []
   },
   d1: {
-    label: '1/1 厦门岛', short: '1/1', color: '#1b6ca8', c2: '#4fa3d8',
-    title: '厦门岛一日：八市 → 沙坡尾 → 南普陀 → 厦大 → 曾厝垵 → 中山路',
-    summary: '地铁 1 号线直达镇海路；从老城吃到海边，顺时针走，不走回头路；傍晚在环岛路看日落，回中山路吃晚餐，再坐地铁回集美。',
-    route: ['hanting','jimei-station','zhenhailu','bashi','wutang','shapowei','maojie','nanputuo','xmu','baicheng','zengcuoan','tangyan'],
-    back: ['tangyan','zhenhailu','jimei-station','hanting']
+    label: '1/1 厦门岛·鼓浪屿', short: '1/1', color: '#2f5a63', c2: '#56838a',
+    title: '厦门岛 + 鼓浪屿一日：幸福路 → 斗西路 → 沙坡尾 → 南普陀 → 环岛路 → 鼓浪屿 → 中山路',
+    summary: '10:30 从酒店出门（早餐在石鼓路解决）；地铁 1 号线到中山公园站，先逛幸福路、斗西路老城咖啡街；乌糖沙茶面午餐 → 沙坡尾 → 南普陀 → 环岛路白城沙滩；16:15 到厦鼓码头，坐 16:30 的船上鼓浪屿看日落和夜景；19:30 夜航回轮渡码头，20:00 堂宴晚餐，21:10 镇海路地铁回集美，约 21:55 到酒店。',
+    route: ['hanting','jimei-station','zhongshangongyuan','xingfulu','douxilu','wutang','shapowei','nanputuo','baicheng','xiagui','gulangyu','tangyan','zhenhailu'],
+    back: ['zhenhailu','jimei-station','hanting']
   },
   d2: {
-    label: '1/2 泉州', short: '1/2', color: '#7b4aa8', c2: '#b07ad6',
+    label: '1/2 泉州', short: '1/2', color: '#8a5a3c', c2: '#b98a63',
     title: '泉州一日：蟳埔簪花 → 开元寺 → 西街 → 钟楼 → 中山路 → 府文庙 → 清净寺 → 关岳庙 → 天后宫',
     summary: '早餐在厦门北站/车上解决；09:30 厦门北 → 10:00 泉州站；10:40—12:50 蟳埔村簪花拍照（留足 2 小时 10 分）；13:15 开元寺 → 14:15 西街午餐 → 15:15 钟楼 → 15:25 中山路/面线糊 → 16:05 府文庙 → 16:40 清净寺 → 17:00 关岳庙 → 17:20 斯丹姜母鸭 → 18:35 天后宫外观 → 18:45 秉正堂 → 19:05 打车，19:35 泉州站，21:00 回厦门北。',
     route: ['qz-station','xunpu','kaiyuan','xijie','zhonglou','zhongshanlu','fuwenmiao','qingjingsi','guanyuemiao','sidan','tianhougong','bingzhengtang'],
     back: ['bingzhengtang','qz-station'],
-    extra: '<div class="callout callout-red"><b>泉州下午时间账（按分钟算过）</b><br>13:15 开元寺 60′ → 14:15 西街+午餐 60′ → 15:15 钟楼 10′ → 15:25 中山路+水门国仔 40′ → 16:05 府文庙 35′ → 16:40 清净寺 20′ → 17:00 关岳庙 20′ → 17:20 斯丹晚餐 55′ → 18:35 天后宫外观 10′ → 18:45 秉正堂 20′ → 19:05 打车 30′ → 19:35 泉州站。合计 6 小时 20 分（含步行换场约 20′），刚好卡到 19:35，留 1 小时 25 分在车站兜底；所以金鱼巷主线不排、天后宫只看外观（17:30 闭馆）。若簪花超时 30 分钟：先砍天后宫外观，再砍府文庙或清净寺，绝不砍回程。</div><div class="callout callout-amber"><b>泉州特色体验（时间富余再加）</b><br>· <b>古城小白车</b>：2 元/人，招手即停，首班 6:30、末班 22:00，走累了就坐一段。<br>· <b>金鱼巷</b>：就在中山路旁，若 15:50 前已逛完中山路、时间富余，可绕进去 15—20 分钟；主线不排它。<br>· <b>提线木偶戏</b>：木偶大剧场“经典小戏专场”，约 60 分钟，30/50/80 元，需提前看排期购票；今天要赶 21:00 高铁，适合下次专程看。<br>· <b>南音 / 免费非遗演出</b>：正音书院、南音艺苑常有公益场，需公众号预约；碰上场次可替换府文庙或金鱼巷。<br>· <b>西街天台看东西塔</b>：想拍日落双塔，可把西街留到 16:30 后，但会挤掉府文庙/清净寺，二选一。</div>'
+    extra: '<div class="callout callout-red"><b>泉州下午时间账（按分钟算过）</b><br>13:15 开元寺 60′ → 14:15 西街+午餐 60′ → 15:15 钟楼 10′ → 15:25 中山路+水门国仔 40′ → 16:05 府文庙 35′ → 16:40 清净寺 20′ → 17:00 关岳庙 20′ → 17:20 斯丹晚餐 55′ → 18:35 天后宫外观 10′ → 18:45 秉正堂 20′ → 19:05 打车 30′ → 19:35 泉州站。合计 6 小时 20 分（含步行换场约 20′），刚好卡到 19:35，留 1 小时 25 分在车站兜底；所以金鱼巷主线不排、天后宫只看外观（17:30 闭馆）。若簪花超时 30 分钟：先砍天后宫外观，再砍府文庙或清净寺，绝不砍回程。</div><div class="callout callout-amber"><b>泉州特色体验（时间富余再加）</b>　<a href="#zanhua" style="color:inherit;font-weight:800;text-decoration:underline">簪花店推荐与预约 →</a><br>· <b>古城小白车</b>：2 元/人，招手即停，首班 6:30、末班 22:00，走累了就坐一段。<br>· <b>金鱼巷</b>：就在中山路旁，若 15:50 前已逛完中山路、时间富余，可绕进去 15—20 分钟；主线不排它。<br>· <b>提线木偶戏</b>：木偶大剧场“经典小戏专场”，约 60 分钟，30/50/80 元，需提前看排期购票；今天要赶 21:00 高铁，适合下次专程看。<br>· <b>南音 / 免费非遗演出</b>：正音书院、南音艺苑常有公益场，需公众号预约；碰上场次可替换府文庙或金鱼巷。<br>· <b>西街天台看东西塔</b>：想拍日落双塔，可把西街留到 16:30 后，但会挤掉府文庙/清净寺，二选一。</div>'
   },
   d3: {
-    label: '1/3 集美', short: '1/3', color: '#138a7a', c2: '#4bb8a7',
-    title: '集美学村慢逛：石鼓路 → 大社 → 龙舟池 → 鳌园 → 十里长堤日落 → 厦门北',
-    summary: '早上退房寄存行李；石鼓路吃早餐；大社、龙舟池、鳌园、陈嘉庚纪念馆一圈；中午好口味煎蟹；下午十里长堤看海等日落；17:35 回酒店取行李，17:45 进地铁，19:30 回深圳北。',
-    route: ['hanting','shigu','dashe','longzhouchi','jiageng','jimei-museum','haokouwei','shilichangdi'],
+    label: '1/3 集美', short: '1/3', color: '#4e6b57', c2: '#7a9a84',
+    title: '集美学村慢逛：石鼓路 → 大社 → 好口味煎蟹 → 龙舟池 → 鳌园 → 十里长堤日落 → 厦门北',
+    summary: '10:30 退房、寄存行李；石鼓路早午餐；集美大社、好口味煎蟹午餐、龙舟池、鳌园、陈嘉庚纪念馆一圈；15:30 到十里长堤看海等日落；17:30 回酒店取行李，17:45 进地铁，19:30 回深圳北。',
+    route: ['hanting','shigu','dashe','haokouwei','longzhouchi','jiageng','jimei-museum','shilichangdi'],
     back: ['shilichangdi','hanting','jimei-station','xm-north']
   }
 };
@@ -1397,54 +1479,58 @@ const STOPS = [
    tips:'提前和司机约定：美峰站 BRT 站牌下或美峰体育公园门口，00:45 上车；备选东亭站/阳光小镇。'},
 
   /* ---------------- Day 1 ---------------- */
-  {id:'hanting', day:'d1', order:1, name:'汉庭厦门集美学村酒店', kind:'hotel', time:'08:05', lat:24.5766, lng:118.0940,
-   short:'出发（带身份证/预约码）', amap:'汉庭厦门集美学村酒店', city:'厦门',
-   desc:'08:05 从酒店出发，打车 5—8 分钟到集美学村站（或步行 23 分钟）。',
-   tips:'今天全靠地铁 1 号线进出岛，提前在支付宝/微信开通厦门地铁乘车码。'},
-  {id:'jimei-station', day:'d1', order:2, name:'集美学村站', kind:'transit', time:'08:15', lat:24.5666, lng:118.0874,
-   short:'地铁 1 号线 → 镇海路', amap:'集美学村站', city:'厦门',
-   desc:'地铁 1 号线（往镇海路方向）14 站，约 35 分钟；高崎—园博苑段是跨海段，坐右侧看海。',
-   tips:'早高峰 8:15—8:45 人较多，留 5 分钟进站。'},
-  {id:'zhenhailu', day:'d1', order:3, name:'镇海路站', kind:'transit', time:'08:55', lat:24.4534, lng:118.0781,
-   short:'岛内起点 · 步行去八市', amap:'镇海路站', city:'厦门',
-   desc:'1 号线岛内终点，出站步行约 10 分钟到八市（第八市场）。',
-   tips:'晚上回程也在这里上车，先记住出入口位置。'},
-  {id:'bashi', day:'d1', order:4, name:'八市（第八市场）', kind:'food', time:'09:05', lat:24.4610, lng:118.0697,
-   short:'早餐：阿杰五香 / 友生沙茶面 / 浮屿鸭肉粥', amap:'第八市场(厦门)', city:'厦门',
-   desc:'厦门最市井的老菜市场，2026 必吃榜扎堆：阿杰五香（开禾路 111 号，¥12）、友生风味小吃（营平市场，¥28）、浮屿大同鸭肉粥（¥30）、明月虾面（¥26）。',
-   tips:'少量多样：两人分一份五香 + 一碗沙茶面 + 一碗鸭肉粥；市场地面湿滑，穿好走的鞋。'},
-  {id:'wutang', day:'d1', order:5, name:'乌糖沙茶面（民族路店）', kind:'food', time:'11:00', lat:24.4463, lng:118.0793,
+  {id:'hanting', day:'d1', order:1, name:'汉庭厦门集美学村酒店', kind:'hotel', time:'10:30', lat:24.5766, lng:118.0940,
+   short:'10:30 出发（早餐在石鼓路解决）', amap:'汉庭厦门集美学村酒店', city:'厦门',
+   desc:'今天不用早起：09:45 去石鼓路吃早餐（锦记鸡蛋汉堡 / 杨府匠麻糍 / 冬粉鸭），10:30 回酒店拿东西出发；10:35 打车 5—8 分钟到集美学村站。',
+   tips:'带身份证（鼓浪屿船票实名）、充电宝、防风外套；今天地铁 + 步行 + 打车，穿好走的鞋。'},
+  {id:'jimei-station', day:'d1', order:2, name:'集美学村站', kind:'transit', time:'10:40', lat:24.5666, lng:118.0874,
+   short:'地铁 1 号线 → 中山公园站', amap:'集美学村站', city:'厦门',
+   desc:'地铁 1 号线（往镇海路方向）到中山公园站，13 站约 33 分钟；高崎—园博苑段是跨海段，坐右侧看海。',
+   tips:'10:40 进站，已避开早高峰；中山公园站 3A 口出。'},
+  {id:'zhongshangongyuan', day:'d1', order:3, name:'中山公园站', kind:'transit', time:'11:15', lat:24.4592, lng:118.0846,
+   short:'3A 口出 · 步行 8 分钟到幸福路', amap:'中山公园站(厦门)', city:'厦门',
+   desc:'1 号线中山公园站，3A 口出，沿公园南路/公园西路步行约 8 分钟到幸福路。',
+   tips:'先不用管回程，晚上从镇海路站上车。'},
+  {id:'xingfulu', day:'d1', order:4, name:'幸福路', kind:'spot', time:'11:25', lat:24.4630, lng:118.0800,
+   short:'老城咖啡街 · 先喝一杯（35 分钟）', amap:'幸福路(厦门)', city:'厦门',
+   desc:'不到 500 米的老街，绿树、老别墅、咖啡店和选物小店混在一起，是老厦门松弛感最足的一段；先在这里喝杯咖啡/吃个可颂。',
+   tips:'停留 35 分钟：挑一家顺眼的咖啡馆坐 20 分钟，再沿街走到斗西路；不必专程找某一家。'},
+  {id:'douxilu', day:'d1', order:5, name:'斗西路', kind:'spot', time:'12:00', lat:24.4665, lng:118.0811,
+   short:'老别墅、绿荫、选物店（25 分钟）', amap:'斗西路(厦门)', city:'厦门',
+   desc:'斗西路—百家村一带保留了不少老别墅和骑楼，绿荫浓，沿途藏着咖啡店、甜品店和选物店；和幸福路连在一起逛刚好。',
+   tips:'停留 25 分钟；12:25 打车去乌糖沙茶面（约 8 分钟）。'},
+  {id:'wutang', day:'d1', order:6, name:'乌糖沙茶面（民族路店）', kind:'food', time:'12:30', lat:24.4463, lng:118.0793,
    short:'午餐：沙茶面（2026 必吃榜）', amap:'乌糖沙茶面(民族路店)', city:'厦门',
    desc:'民族路，2026 必吃榜新上榜，人均 ¥40；沙茶汤底浓、微辣鲜甜，本地人吃了二十多年。',
-   tips:'11:00 错峰吃，避免 12 点排队；吃完步行 8 分钟到沙坡尾。'},
-  {id:'shapowei', day:'d1', order:6, name:'沙坡尾', kind:'spot', time:'11:45', lat:24.4399, lng:118.0829,
-   short:'避风坞、艺术西区、双子塔机位', amap:'沙坡尾', city:'厦门',
+   tips:'12:30 错峰吃；吃完沿民族路步行约 10 分钟到沙坡尾。'},
+  {id:'shapowei', day:'d1', order:7, name:'沙坡尾', kind:'spot', time:'13:15', lat:24.4399, lng:118.0829,
+   short:'避风坞、艺术西区、双子塔机位（55 分钟）', amap:'沙坡尾', city:'厦门',
    desc:'老渔港改造的文艺街区，避风坞 + 艺术西区好拍；对面是世茂双子塔。',
-   tips:'免费；中午晒，带水/防晒。艺术西区周末有小市集。'},
-  {id:'maojie', day:'d1', order:7, name:'顶澳仔猫街', kind:'spot', time:'12:50', lat:24.4415, lng:118.0875,
-   short:'猫主题涂鸦街（路过 20 分钟）', amap:'顶澳仔猫街', city:'厦门',
-   desc:'连接沙坡尾与南普陀的小街，猫元素涂鸦、文创小店。',
-   tips:'顺路逛，不必久留。'},
-  {id:'nanputuo', day:'d1', order:8, name:'南普陀寺', kind:'spot', time:'13:15', lat:24.4433, lng:118.0915,
-   short:'免费祈福、素饼', amap:'南普陀寺', city:'厦门',
+   tips:'停留 55 分钟；14:10 打车去南普陀（约 6 分钟）。'},
+  {id:'nanputuo', day:'d1', order:8, name:'南普陀寺', kind:'spot', time:'14:20', lat:24.4433, lng:118.0915,
+   short:'免费祈福、素饼（40 分钟）', amap:'南普陀寺', city:'厦门',
    desc:'闽南名刹，背靠五老峰，免费开放；节假日建议在公众号提前预约。',
-   tips:'寺内免费领香；素饼适合当伴手礼。'},
-  {id:'xmu', day:'d1', order:9, name:'厦门大学（思明校区）', kind:'spot', time:'14:15', lat:24.4399, lng:118.0930,
-   short:'需提前 3 天摇号（可选）', amap:'厦门大学(思明校区)', city:'厦门',
-   desc:'中国最美校园之一：嘉庚建筑、芙蓉湖、芙蓉隧道。2026 年起实行“线上预约 + 摇号”：提前 3 个自然日 0:00 登记，16:00 摇号、20:00 出结果。',
-   tips:'1/1 入校 → 12/29 0:00 在「厦门大学访客预约系统」公众号登记；没中签就跳过，直接去白城沙滩，不耽误行程。'},
-  {id:'baicheng', day:'d1', order:10, name:'白城沙滩', kind:'spot', time:'15:45', lat:24.4333, lng:118.0996,
-   short:'海边散步、看厦大/双子塔', amap:'白城沙滩', city:'厦门',
-   desc:'环岛路西段沙滩，紧邻厦大白城校门，视野开阔。',
-   tips:'免费；风大，带件外套。'},
-  {id:'zengcuoan', day:'d1', order:11, name:'曾厝垵', kind:'spot', time:'16:35', lat:24.4286, lng:118.1180,
-   short:'文创渔村 + 17:25 环岛路日落', amap:'曾厝垵', city:'厦门',
-   desc:'小吃/文创/民宿聚集的文艺渔村；17:25 左右在环岛路海边看日落。',
-   tips:'人很多，主街逛 20 分钟即可；五兰沙茶面（2026 必吃榜）可作加餐。'},
-  {id:'tangyan', day:'d1', order:12, name:'堂宴·老厦门私房菜（中山路店）', kind:'food', time:'18:00', lat:24.4530, lng:118.0812,
+   tips:'停留 40 分钟；寺内免费领香；15:00 打车去白城沙滩（约 5 分钟）。'},
+  {id:'baicheng', day:'d1', order:9, name:'环岛路 · 白城沙滩', kind:'spot', time:'15:10', lat:24.4333, lng:118.0996,
+   short:'海边散步、看厦大/双子塔（40 分钟）', amap:'白城沙滩', city:'厦门',
+   desc:'环岛路西段，紧邻厦大白城校门；时间有限就在白城—音乐广场这一段走走，吹海风看海。',
+   tips:'停留 40 分钟；15:50 打车去厦鼓码头（约 25 分钟），16:15 前到码头。'},
+  {id:'xiagui', day:'d1', order:10, name:'厦鼓码头（东渡客运码头）', kind:'transit', time:'16:15', lat:24.4827, lng:118.0698,
+   short:'坐船去鼓浪屿（16:30 班次）', amap:'厦鼓码头', city:'厦门',
+   desc:'游客白天从东渡客运码头（厦鼓码头）坐船到三丘田/内厝澳，往返 35 元起，船程约 20 分钟；冬季末班 17:30。',
+   tips:'务必提前在「屿见厦门」小程序买票、带身份证；16:15 到码头安检，坐 16:30—16:40 的船。船票含一次返程，返程航班不限、20 天内有效。'},
+  {id:'gulangyu', day:'d1', order:11, name:'鼓浪屿（三丘田码头）', kind:'spot', time:'16:50', lat:24.4512, lng:118.0698,
+   short:'日落 + 龙头路 + 夜景（2h40）', amap:'鼓浪屿三丘田码头', city:'厦门',
+   desc:'16:50 上岛：三丘田 → 最美转角 → 龙头路 → 海边步道/皓月园，17:25 左右看海上日落，再逛夜景。',
+   tips:'停留 2 小时 40 分；19:30 从三丘田坐夜航回轮渡码头 2 号厅（17:50 后运营，约 20 分钟），下船就是中山路。想上日光岩/菽庄花园需更早，今天只做轻量环岛。'},
+  {id:'tangyan', day:'d1', order:12, name:'堂宴·老厦门私房菜（中山路店）', kind:'food', time:'20:00', lat:24.4530, lng:118.0812,
    short:'晚餐：香酥芋泥鸭 / 黄鱼煮面线', amap:'堂宴老厦门私房菜(中山路店)', city:'厦门',
    desc:'思明南路老虎城购物中心 3 楼（麦当劳楼上），2026 必吃榜连续 8 年上榜，人均 ¥96。',
-   tips:'提前订位/取号；从曾厝垵打车约 15—20 分钟。吃完 19:20 步行 10 分钟到镇海路站，19:40 坐地铁 1 号线回集美学村，20:15 到酒店。若累了不想动，就在曾厝垵吃临家闽南菜（环岛路店，2026 必吃榜，¥127，茶油姜母鸭）。'},
+   tips:'提前订位；从轮渡码头步行约 8 分钟。吃完 21:00 步行 8 分钟到镇海路站，21:10 地铁 1 号线回集美学村，21:45 到站，21:55 到酒店。'},
+  {id:'zhenhailu', day:'d1', order:13, name:'镇海路站', kind:'transit', time:'21:10', lat:24.4534, lng:118.0781,
+   short:'地铁 1 号线 → 集美学村', amap:'镇海路站', city:'厦门',
+   desc:'21:10 进站，往集美学村方向 14 站约 35 分钟；末班 23:49，时间充裕。',
+   tips:'集美学村站出站打车 5—8 分钟回酒店，约 21:55 到。'},
 
   /* ---------------- Day 2 ---------------- */
   {id:'qz-station', day:'d2', order:1, name:'泉州站', kind:'transit', time:'10:00', lat:24.9769, lng:118.5632,
@@ -1454,7 +1540,7 @@ const STOPS = [
   {id:'xunpu', day:'d2', order:2, name:'蟳埔村（簪花围）', kind:'spot', time:'10:40', lat:24.8585, lng:118.6485,
    short:'簪真花 + 蚵壳厝 + 顺济宫（2h10）', amap:'蟳埔村', city:'泉州',
    desc:'泉州丰泽区东海街道，蟳埔女习俗（簪花围）国家级非遗。村里簪花店统一定价约 40 元/人起（含盘发 + 鲜花 + 1—2 套服装），化妆/摄影另计。建议 10:40—12:50：簪花约 45 分钟 + 拍照 60 分钟 + 换衣/逛村 25 分钟。',
-   tips:'元旦假期务必提前 1—2 天预约（小红书/美团/大众点评），明确说“要真花/鲜花簪花围”，约 10:30—10:45 档。口碑店：蟳埔女写生基地（海华路 803 号）、蟳埔文创摄影基地（海华路 763 号）、渔家老院子（海华路 799 号）、阿玲簪花店（蟳埔村 372 号）、红浔哥簪花馆（海宁路 297 号）——以当季评价为准。12:50 准时打车去开元寺（约 25 分钟），别在村里磨太久。'},
+   tips:'元旦假期务必提前 1—2 天预约（小红书/美团/大众点评），明确说“要真花/鲜花簪花围”，约 10:30—10:45 档。口碑店（详见下方「簪花店」板块）：蟳埔女写生基地（海华路 803 号）、蟳埔文创摄影基地（海华路 763 号）、渔家老院子（海华路 799 号）、阿玲簪花店（蟳埔村 372 号）、红浔哥簪花馆（海宁路 297 号）——以当季评价为准。12:50 准时打车去开元寺（约 25 分钟），别在村里磨太久。'},
   {id:'kaiyuan', day:'d2', order:3, name:'开元寺', kind:'spot', time:'13:15', lat:24.9173, lng:118.5811,
    short:'东西塔、大雄宝殿（免费，60 分钟）', amap:'开元寺(泉州)', city:'泉州',
    desc:'福建最大佛教寺院之一，始建于唐，东西塔是泉州地标；免费，6:30—17:30。',
@@ -1497,38 +1583,38 @@ const STOPS = [
    tips:'吃 20 分钟；19:05 打车去泉州站（约 25—30 分钟），19:35 前到站，21:00 发车，留 1 小时 25 分兜底。'},
 
   /* ---------------- Day 3 ---------------- */
-  {id:'hanting', day:'d3', order:1, name:'汉庭厦门集美学村酒店', kind:'hotel', time:'09:00', lat:24.5766, lng:118.0940,
-   short:'退房、寄存行李', amap:'汉庭厦门集美学村酒店', city:'厦门',
-   desc:'今天不换酒店，行李寄存在前台，17:35 回来取。',
+  {id:'hanting', day:'d3', order:1, name:'汉庭厦门集美学村酒店', kind:'hotel', time:'10:30', lat:24.5766, lng:118.0940,
+   short:'10:30 退房、寄存行李', amap:'汉庭厦门集美学村酒店', city:'厦门',
+   desc:'10:30 退房，今天不换酒店，行李寄存在前台，17:30 回来取。',
    tips:'确认前台寄存到几点；贵重物品随身。1/3 不建议再进岛：地铁来回约 1.5 小时，会压缩集美和赶车时间；岛内留给 1/1 一天刚好。'},
-  {id:'shigu', day:'d3', order:2, name:'石鼓路（早餐街）', kind:'food', time:'09:10', lat:24.5758, lng:118.0941,
-   short:'早餐：鸡蛋汉堡 / 麻糍 / 板栗饼', amap:'石鼓路(集美)', city:'厦门',
+  {id:'shigu', day:'d3', order:2, name:'石鼓路（早餐街）', kind:'food', time:'10:35', lat:24.5758, lng:118.0941,
+   short:'早午餐：鸡蛋汉堡 / 麻糍 / 板栗饼', amap:'石鼓路(集美)', city:'厦门',
    desc:'集美学子的“第二食堂”，800 米老街：锦记鸡蛋汉堡、杨府匠麻糍、帕帕烘焙板栗饼、老爷爷土笋冻、冬粉鸭。',
-   tips:'人均十几块吃到撑；边走边吃。'},
-  {id:'dashe', day:'d3', order:3, name:'集美大社', kind:'spot', time:'09:45', lat:24.5650, lng:118.0925,
-   short:'陈嘉庚故居、大社戏台、闽南古厝', amap:'集美大社', city:'厦门',
+   tips:'10:35—11:15 慢慢吃；今天 10:30 才出门，不用早起；吃完走去集美大社约 5 分钟。'},
+  {id:'dashe', day:'d3', order:3, name:'集美大社', kind:'spot', time:'11:20', lat:24.5650, lng:118.0925,
+   short:'陈嘉庚故居、大社戏台、闽南古厝（45 分钟）', amap:'集美大社', city:'厦门',
    desc:'集美最老的村落，红砖古厝 + 南洋风；陈嘉庚故居（嘉庚路 149 号）免费，8:00—17:30。',
-   tips:'大社戏台沙茶面 16:00 才开门，下午再回来吃。'},
-  {id:'longzhouchi', day:'d3', order:4, name:'龙舟池', kind:'spot', time:'10:45', lat:24.5665, lng:118.0961,
-   short:'嘉庚建筑倒影、南薰楼', amap:'龙舟池', city:'厦门',
-   desc:'陈嘉庚 1950 年围垦的人工池，池畔南薰楼、道南楼倒映水面，是集美最经典的机位。',
-   tips:'免费；上午顺光。'},
-  {id:'jiageng', day:'d3', order:5, name:'嘉庚公园·鳌园', kind:'spot', time:'11:15', lat:24.5690, lng:118.1025,
-   short:'青石浮雕、集美解放纪念碑（免费）', amap:'鳌园(集美)', city:'厦门',
-   desc:'鳌园原为小岛，园内 50 米门廊青石浮雕很精；嘉庚公园和鳌园均免费，8:00—17:30（10 月—5 月）。',
-   tips:'海边风大；从龙舟池步行约 10 分钟。'},
-  {id:'jimei-museum', day:'d3', order:6, name:'陈嘉庚纪念馆', kind:'spot', time:'12:00', lat:24.5726, lng:118.1024,
-   short:'免费、无需预约（周一闭馆）', amap:'陈嘉庚纪念馆', city:'厦门',
-   desc:'浔江路 8 号，常年免费开放、无需预约；1/3 是周日，正常开放。',
-   tips:'参观约 40 分钟；室内可避风。'},
-  {id:'haokouwei', day:'d3', order:7, name:'好口味煎蟹馆（集源店）', kind:'food', time:'13:00', lat:24.5750, lng:118.0910,
+   tips:'停留 45 分钟；大社戏台沙茶面 16:00 才开门，下午再回来吃。'},
+  {id:'haokouwei', day:'d3', order:4, name:'好口味煎蟹馆（集源店）', kind:'food', time:'12:10', lat:24.5750, lng:118.0910,
    short:'午餐：煎蟹（2026 必吃榜）', amap:'好口味煎蟹馆(集源店)', city:'厦门',
    desc:'集源路 58 号 4 楼，离酒店步行约 3 分钟；煎蟹、海蛎煎、醋肉。',
-   tips:'中午 13:00 错峰；提前电话留位。'},
-  {id:'shilichangdi', day:'d3', order:8, name:'十里长堤', kind:'spot', time:'14:30', lat:24.5685, lng:118.0885,
-   short:'海堤、厦门大桥、17:25 日落', amap:'十里长堤(集美)', city:'厦门',
+   tips:'12:10 错峰；提前电话留位；吃完 13:10 走去龙舟池约 8 分钟。'},
+  {id:'longzhouchi', day:'d3', order:5, name:'龙舟池', kind:'spot', time:'13:20', lat:24.5665, lng:118.0961,
+   short:'嘉庚建筑倒影、南薰楼（30 分钟）', amap:'龙舟池', city:'厦门',
+   desc:'陈嘉庚 1950 年围垦的人工池，池畔南薰楼、道南楼倒映水面，是集美最经典的机位。',
+   tips:'停留 30 分钟；免费；下午光线也好看。'},
+  {id:'jiageng', day:'d3', order:6, name:'嘉庚公园·鳌园', kind:'spot', time:'13:55', lat:24.5690, lng:118.1025,
+   short:'青石浮雕、集美解放纪念碑（免费，45 分钟）', amap:'鳌园(集美)', city:'厦门',
+   desc:'鳌园原为小岛，园内 50 米门廊青石浮雕很精；嘉庚公园和鳌园均免费，8:00—17:30（10 月—5 月）。',
+   tips:'停留 45 分钟；海边风大；从龙舟池步行约 10 分钟。'},
+  {id:'jimei-museum', day:'d3', order:7, name:'陈嘉庚纪念馆', kind:'spot', time:'14:45', lat:24.5726, lng:118.1024,
+   short:'免费、无需预约（周一闭馆，40 分钟）', amap:'陈嘉庚纪念馆', city:'厦门',
+   desc:'浔江路 8 号，常年免费开放、无需预约；1/3 是周日，正常开放。',
+   tips:'参观 40 分钟；室内可避风；15:25 走去十里长堤约 10 分钟。'},
+  {id:'shilichangdi', day:'d3', order:8, name:'十里长堤', kind:'spot', time:'15:30', lat:24.5685, lng:118.0885,
+   short:'海堤、厦门大桥、17:25 日落（2 小时）', amap:'十里长堤(集美)', city:'厦门',
    desc:'集美学村站旁的海边长堤，看厦门大桥、海风和日落；可租共享单车慢慢骑。',
-   tips:'16:45—17:25 看日落；17:30 打车回酒店取行李（5 分钟）。若想吃大社戏台沙茶面（16:00 开门），15:50 先去吃一碗再回来赶日落。'},
+   tips:'15:30—17:30 慢慢待着；16:45—17:25 看日落；17:30 打车回酒店取行李（5 分钟）。若想吃大社戏台沙茶面（16:00 开门），16:00 走过去 10 分钟吃一碗再回来。'},
   {id:'jimei-station', day:'d3', order:9, name:'集美学村站', kind:'transit', time:'17:45', lat:24.5666, lng:118.0874,
    short:'地铁 1 号线 → 厦门北站', amap:'集美学村站', city:'厦门',
    desc:'17:45 进站，8 站约 20 分钟，18:10 到厦门北站，19:30 发车，留 1 小时 20 分缓冲。',
@@ -1541,18 +1627,20 @@ const STOPS = [
 
 const FOODS = [
   {name:'好口味煎蟹馆（集源店）', city:'厦门', area:'集美·集源路 58 号 4 楼', price:'¥108', dish:'招牌煎蟹、海蛎煎、醋肉', meal:'12/31 晚餐 / 1/3 午餐', tags:['2026必吃榜','连续2年'], note:'离汉庭步行约 3 分钟；跨年夜先电话确认营业时间，1/3 中午适合正餐。', amap:'好口味煎蟹馆(集源店)', lat:24.5750, lng:118.0910},
-  {name:'阿杰五香', city:'厦门', area:'八市·开禾路 111 号', price:'¥12', dish:'五香卷', meal:'1/1 早餐', tags:['2025必吃榜','八市老摊'], note:'开禾路与担水巷交口，八市路口走 20 米；3 元一条，外酥里嫩。', amap:'阿杰五香(开禾路)', lat:24.4615, lng:118.0710},
-  {name:'友生风味小吃（营平农产品市场店）', city:'厦门', area:'八市·营平市场入口', price:'¥28', dish:'沙茶面', meal:'1/1 早餐', tags:['2026必吃榜','连续2年'], note:'厦禾路营平菜市场入口、靠近开元路；沙茶汤底浓，本地人吃了近 50 年。', amap:'友生风味小吃(营平农产品市场店)', lat:24.4605, lng:118.0705},
-  {name:'浮屿大同鸭肉粥（始于 1983）', city:'厦门', area:'浮屿·厦禾路', price:'¥30', dish:'鸭肉粥', meal:'1/1 早餐（可选）', tags:['2026必吃榜','连续3年'], note:'鸭粥肉质酥烂、粥底绵密；从八市步行约 5 分钟。', amap:'浮屿大同鸭肉粥', lat:24.4625, lng:118.0746},
-  {name:'明月虾面（厦禾路店）', city:'厦门', area:'厦禾路', price:'¥26', dish:'经典虾面', meal:'1/1 早餐（可选）', tags:['2026必吃榜','2026新上榜'], note:'鲜虾汤底每日文火慢熬，面条手工现做；和八市早餐二选一即可。', amap:'明月虾面(厦禾路店)', lat:24.4610, lng:118.0720},
-  {name:'乌糖沙茶面（民族路店）', city:'厦门', area:'民族路', price:'¥40', dish:'沙茶面', meal:'1/1 午餐', tags:['2026必吃榜','2026新上榜'], note:'二十年专做沙茶面，自家制沙茶酱；11:00 错峰吃，吃完步行去沙坡尾。', amap:'乌糖沙茶面(民族路店)', lat:24.4463, lng:118.0793},
-  {name:'五兰沙茶面（曾厝垵店）', city:'厦门', area:'曾厝垵', price:'¥37', dish:'招牌沙茶面', meal:'1/1 下午加餐（可选）', tags:['2026必吃榜','2026新上榜'], note:'清晨现熬沙茶汤底；如果午餐乌糖吃过了，这里可以只点一碗分着尝。', amap:'五兰沙茶面(曾厝垵店)', lat:24.4286, lng:118.1180},
-  {name:'堂宴·老厦门私房菜（中山路店）', city:'厦门', area:'思明南路老虎城 3 楼', price:'¥96', dish:'香酥芋泥鸭、黄鱼煮面线', meal:'1/1 晚餐', tags:['2026必吃榜','连续8年'], note:'2026 必吃榜连续 8 年上榜；在老虎城购物中心 3 楼（麦当劳楼上），离镇海路地铁站步行约 10 分钟。', amap:'堂宴老厦门私房菜(中山路店)', lat:24.4530, lng:118.0812},
-  {name:'临家闽南菜（环岛路店）', city:'厦门', area:'环岛南路 308 号（曾厝垵对面）', price:'¥127', dish:'茶油姜母鸭、土猪汤', meal:'1/1 晚餐备选', tags:['2026必吃榜','连续2年'], note:'如果不想再折腾去中山路，就在曾厝垵对面吃这家；靠海位置要提前订。', amap:'临家闽南菜(环岛路店)', lat:24.4275, lng:118.1185},
+  {name:'阿杰五香', city:'厦门', area:'八市·开禾路 111 号', price:'¥12', dish:'五香卷', meal:'备选早餐（八市，需早起）', tags:['2025必吃榜','八市老摊'], note:'开禾路与担水巷交口，八市路口走 20 米；3 元一条，外酥里嫩。1/1 已改 10:30 出门，想吃八市需 8 点前到。', amap:'阿杰五香(开禾路)', lat:24.4615, lng:118.0710},
+  {name:'友生风味小吃（营平农产品市场店）', city:'厦门', area:'八市·营平市场入口', price:'¥28', dish:'沙茶面', meal:'备选早餐（八市，需早起）', tags:['2026必吃榜','连续2年'], note:'厦禾路营平菜市场入口、靠近开元路；沙茶汤底浓，本地人吃了近 50 年。', amap:'友生风味小吃(营平农产品市场店)', lat:24.4605, lng:118.0705},
+  {name:'浮屿大同鸭肉粥（始于 1983）', city:'厦门', area:'浮屿·厦禾路', price:'¥30', dish:'鸭肉粥', meal:'备选早餐（八市，需早起）', tags:['2026必吃榜','连续3年'], note:'鸭粥肉质酥烂、粥底绵密；从八市步行约 5 分钟。', amap:'浮屿大同鸭肉粥', lat:24.4625, lng:118.0746},
+  {name:'明月虾面（厦禾路店）', city:'厦门', area:'厦禾路', price:'¥26', dish:'经典虾面', meal:'备选早餐（八市，需早起）', tags:['2026必吃榜','2026新上榜'], note:'鲜虾汤底每日文火慢熬，面条手工现做；和八市早餐二选一即可。', amap:'明月虾面(厦禾路店)', lat:24.4610, lng:118.0720},
+  {name:'乌糖沙茶面（民族路店）', city:'厦门', area:'民族路', price:'¥40', dish:'沙茶面', meal:'1/1 午餐', tags:['2026必吃榜','2026新上榜'], note:'二十年专做沙茶面，自家制沙茶酱；12:30 错峰吃，吃完沿民族路步行约 10 分钟到沙坡尾。', amap:'乌糖沙茶面(民族路店)', lat:24.4463, lng:118.0793},
+  {name:'五兰沙茶面（曾厝垵店）', city:'厦门', area:'曾厝垵', price:'¥37', dish:'招牌沙茶面', meal:'1/1 备选加餐（曾厝垵）', tags:['2026必吃榜','2026新上榜'], note:'清晨现熬沙茶汤底；曾厝垵不在 1/1 主线上，想吃需另安排时间。', amap:'五兰沙茶面(曾厝垵店)', lat:24.4286, lng:118.1180},
+  {name:'堂宴·老厦门私房菜（中山路店）', city:'厦门', area:'思明南路老虎城 3 楼', price:'¥96', dish:'香酥芋泥鸭、黄鱼煮面线', meal:'1/1 晚餐（20:00）', tags:['2026必吃榜','连续8年'], note:'2026 必吃榜连续 8 年上榜；在老虎城购物中心 3 楼（麦当劳楼上），从轮渡码头步行约 8 分钟，吃完步行 8 分钟到镇海路站。', amap:'堂宴老厦门私房菜(中山路店)', lat:24.4530, lng:118.0812},
+  {name:'临家闽南菜（环岛路店）', city:'厦门', area:'环岛南路 308 号（曾厝垵对面）', price:'¥127', dish:'茶油姜母鸭、土猪汤', meal:'1/1 晚餐备选', tags:['2026必吃榜','连续2年'], note:'如果不去中山路，可改在环岛路吃这家；但 1/1 主线是鼓浪屿夜航回轮渡码头，中山路更顺。', amap:'临家闽南菜(环岛路店)', lat:24.4275, lng:118.1185},
+  {name:'幸福路—斗西路咖啡街', city:'厦门', area:'思明·幸福路 / 斗西路', price:'¥35', dish:'手冲咖啡、可颂、甜品', meal:'1/1 上午咖啡', tags:['老城咖啡街','文艺'], note:'不到 500 米的老街 + 老别墅绿荫，咖啡店、选物店密集；1/1 11:25 先到幸福路，再步行到斗西路。', amap:'幸福路(厦门)', lat:24.4630, lng:118.0800},
+  {name:'鼓浪屿龙头路小吃', city:'厦门', area:'鼓浪屿·龙头路', price:'¥30', dish:'鱼丸汤、海蛎煎、叶氏麻糍', meal:'1/1 傍晚小吃', tags:['鼓浪屿老街','边走边吃'], note:'16:50 上岛后顺路逛龙头路，鱼丸汤、麻糍、海蛎煎少量多样；19:30 前回三丘田码头坐夜航。', amap:'龙头路(鼓浪屿)', lat:24.4468, lng:118.0673},
   {name:'黄则和（中山路）', city:'厦门', area:'中山路', price:'¥15', dish:'花生汤、椰子饼', meal:'1/1 甜点 / 伴手礼', tags:['中华老字号'], note:'花生汤烂而不糊、甜而不腻；吃完顺便买椰子饼/馅饼当伴手礼。', amap:'黄则和(中山路)', lat:24.4560, lng:118.0711},
   {name:'大社戏台沙茶面', city:'厦门', area:'集美大社戏台边', price:'¥15', dish:'沙茶面', meal:'1/3 下午（16:00 开门）', tags:['《早餐中国》','集美老字号'], note:'上过《早餐中国》，汤底偏甜、微辣；16:00 开门，卖完就收，适合 1/3 下午去碰运气。', amap:'大社戏台沙茶面', lat:24.5642, lng:118.0918},
-  {name:'石鼓路小吃', city:'厦门', area:'集美·石鼓路', price:'¥15', dish:'鸡蛋汉堡、麻糍、板栗饼', meal:'1/3 早餐', tags:['本地小吃街'], note:'800 米美食老街：锦记鸡蛋汉堡、杨府匠麻糍、帕帕烘焙板栗饼、老爷爷土笋冻、冬粉鸭。', amap:'石鼓路(集美)', lat:24.5758, lng:118.0941},
-  {name:'斯丹姜母鸭（涂门街总店）', city:'泉州', area:'涂门街 100 号', price:'¥75', dish:'姜母鸭、海蛎煎', meal:'1/2 晚餐', tags:['携程2027必打卡','本地老店'], note:'姜母鸭干香入味，本地人从小吃到大；饭点排队，17:15 到店先取号。', amap:'斯丹姜母鸭(涂门街总店)', lat:24.9074, lng:118.5845},
+  {name:'石鼓路小吃', city:'厦门', area:'集美·石鼓路', price:'¥15', dish:'鸡蛋汉堡、麻糍、板栗饼', meal:'1/1 早餐 / 1/3 早午餐', tags:['本地小吃街'], note:'800 米美食老街：锦记鸡蛋汉堡、杨府匠麻糍、帕帕烘焙板栗饼、老爷爷土笋冻、冬粉鸭；1/1 09:45 吃完再出门，1/3 10:35 早午餐。', amap:'石鼓路(集美)', lat:24.5758, lng:118.0941},
+  {name:'斯丹姜母鸭（涂门街总店）', city:'泉州', area:'涂门街 100 号', price:'¥75', dish:'姜母鸭、海蛎煎', meal:'1/2 晚餐', tags:['携程2027必打卡','本地老店'], note:'姜母鸭干香入味，本地人从小吃到大；饭点排队，17:20 到店先取号。', amap:'斯丹姜母鸭(涂门街总店)', lat:24.9074, lng:118.5845},
   {name:'水门国仔面线糊（水门巷 21 号）', city:'泉州', area:'鲤城·水门巷 21 号', price:'¥20', dish:'面线糊 + 油条 + 醋肉', meal:'1/2 下午小吃', tags:['中华老字号','必吃榜常客'], note:'“糊而不烂，清而不浊”；配料几十种，醋肉、油条、大肠是经典搭配。', amap:'水门国仔面线糊(水门巷)', lat:24.9052, lng:118.5848},
   {name:'侯阿婆·烧肉粽（钟楼店）', city:'泉州', area:'钟楼附近', price:'¥25', dish:'烧肉粽', meal:'1/2 午餐', tags:['老字号','必吃榜常客'], note:'40 年老字号，肉粽料足、淋花生酱甜辣酱；可买真空礼盒带走。', amap:'侯阿婆烧肉粽(钟楼店)', lat:24.9150, lng:118.5872},
   {name:'亚佛润饼皮', city:'泉州', area:'西街', price:'¥10', dish:'润饼', meal:'1/2 午餐', tags:['老字号'], note:'西街老字号润饼皮，薄而有韧性；卷胡萝卜丝、海苔、花生糖，边走边吃。', amap:'亚佛润饼皮', lat:24.9165, lng:118.5818},
@@ -1561,7 +1649,7 @@ const FOODS = [
   {name:'张林阿山姜母鸭', city:'泉州', area:'鲤城', price:'¥70', dish:'姜母鸭', meal:'1/2 晚餐备选', tags:['2027米其林必比登'], note:'2027 福建米其林必比登推介；如果斯丹排队太长，可以改吃这家。', amap:'张林阿山姜母鸭', lat:24.9120, lng:118.5850}
 ];
 
-const OVERVIEW_IDS = ['xm-north','hanting','rainbow','bashi','tangyan','zengcuoan','qz-station','xunpu','kaiyuan','zhonglou','tianhougong','longzhouchi','jiageng','jimei-station'];
+const OVERVIEW_IDS = ['xm-north','hanting','rainbow','xingfulu','shapowei','nanputuo','baicheng','gulangyu','tangyan','qz-station','xunpu','kaiyuan','zhonglou','tianhougong','longzhouchi','jiageng','jimei-station'];
 
 /* ============================================================
    HELPERS
@@ -1607,6 +1695,13 @@ function amapNav(s){
 function amapSearch(name, city){
   return 'https://uri.amap.com/search?keyword=' + encodeURIComponent(name) + '&city=' + encodeURIComponent(city) + '&src=xmqz-guide&coordinate=gaode&callnative=1';
 }
+function meituanSearch(name){
+  return 'https://www.meituan.com/s/' + encodeURIComponent(name) + '/';
+}
+function dianpingSearch(name, city){
+  if(city === '泉州') return 'https://www.dianping.com/quanzhou/ch10';
+  return 'https://www.dianping.com/search/keyword/15/0_' + encodeURIComponent(name);
+}
 function esc(str){
   return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
@@ -1626,7 +1721,7 @@ let activeSideKey = null;
 const TABS = [
   {id:'overview', label:'四天总览'},
   {id:'d0', label:'12/31 跨年'},
-  {id:'d1', label:'1/1 厦门岛'},
+  {id:'d1', label:'1/1 厦门岛·鼓浪屿'},
   {id:'d2', label:'1/2 泉州'},
   {id:'d3', label:'1/3 集美'},
   {id:'food', label:'美食地图'}
@@ -1670,6 +1765,8 @@ function foodPopup(f, color){
     '<div class="p-links">' +
       '<a href="' + amapSearch(f.amap, f.city) + '" target="_blank" rel="noopener">高德搜索这家店</a>' +
       '<a class="alt" href="' + amapMarker(f) + '" target="_blank" rel="noopener">地图定位</a>' +
+      '<a href="' + dianpingSearch(f.name, f.city) + '" target="_blank" rel="noopener">大众点评</a>' +
+      '<a class="alt" href="' + meituanSearch(f.name) + '" target="_blank" rel="noopener">美团</a>' +
     '</div>' +
   '</div>';
 }
@@ -1794,17 +1891,17 @@ function renderOverview(){
 
 function renderFoodTab(){
   FOODS.forEach(f => {
-    const color = f.city === '厦门' ? '#1b6ca8' : '#7b4aa8';
+    const color = f.city === '厦门' ? '#2f5a63' : '#8a5a3c';
     const m = L.marker([f.g.lat, f.g.lng], {icon: pinIcon('食', color, true, true)})
       .bindPopup(foodPopup(f, color), {maxWidth: 310})
       .addTo(layerGroup);
     m.on('click', () => setActiveSide('food-' + f.name));
   });
   document.getElementById('side-title').textContent = '美食地图';
-  document.getElementById('side-sub').textContent = '蓝=厦门 · 紫=泉州 · 共 ' + FOODS.length + ' 家';
+  document.getElementById('side-sub').textContent = '黛青=厦门 · 茶褐=泉州 · 共 ' + FOODS.length + ' 家';
   const list = document.getElementById('side-list');
   list.innerHTML = FOODS.map(f => {
-    const color = f.city === '厦门' ? '#1b6ca8' : '#7b4aa8';
+    const color = f.city === '厦门' ? '#2f5a63' : '#8a5a3c';
     return '<div class="side-item" data-key="food-' + esc(f.name) + '">' +
       '<div class="side-num food">食</div>' +
       '<div class="side-main">' +
@@ -1913,6 +2010,8 @@ function renderFoodCards(){
       '<div class="fc-links">' +
         '<a href="' + amapSearch(f.amap, f.city) + '" target="_blank" rel="noopener">高德搜索</a>' +
         '<a href="https://uri.amap.com/marker?position=' + f.g.lng.toFixed(6) + ',' + f.g.lat.toFixed(6) + '&name=' + encodeURIComponent(f.name) + '&src=xmqz-guide&coordinate=gaode&callnative=1" target="_blank" rel="noopener">地图定位</a>' +
+        '<a href="' + dianpingSearch(f.name, f.city) + '" target="_blank" rel="noopener">大众点评</a>' +
+        '<a href="' + meituanSearch(f.name) + '" target="_blank" rel="noopener">美团</a>' +
       '</div>' +
     '</div>';
   }).join('');
